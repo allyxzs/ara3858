@@ -1,0 +1,33 @@
+{
+ "n": 3858,
+ "name": "Routine Diary",
+ "function": "local diary of barriers and wins in visual routines with a timeline",
+ "palette": "#93c5fd",
+ "layout": "split",
+ "port": 38580,
+ "defaults": [
+  27.0,
+  8.0,
+  11.0,
+  30.0
+ ],
+ "result": [
+  29.63,
+  40.74,
+  0.9,
+  3.0
+ ],
+ "inputs": [
+  "Diary entries",
+  "Barriers recorded",
+  "Wins recorded",
+  "Days covered"
+ ],
+ "outputs": [
+  "Barrier share of entries (%)",
+  "Win share of entries (%)",
+  "Entries per day",
+  "Net wins minus barriers"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"16\" y=\"38\" width=\"88\" height=\"58\" rx=\"6\" fill=\"none\" stroke=\"#93c5fd\" stroke-width=\"8\"/><path d=\"M16 38 L28 18 H92 L104 38 M44 66 H76\" fill=\"none\" stroke=\"#93c5fd\" stroke-width=\"7\"/></svg>"
+}
