@@ -1,0 +1,10 @@
+name: ara3858
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Routine Diary — local diary of barriers and wins in visual routines with a timeline (ARA 3858, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3858:
+    main: src/main.cr
